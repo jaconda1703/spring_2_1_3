@@ -1,5 +1,6 @@
 package app.model;
 
+import app.config.AppConfig;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
@@ -8,7 +9,7 @@ import org.springframework.stereotype.Component;
 public class AnimalsCage {
 
     @Autowired
-    @Qualifier("dog")
+    @Qualifier(AppConfig.DOG_BEAN)
     private Animal animal;
 
     public void whatAnimalSay() {
@@ -20,7 +21,7 @@ public class AnimalsCage {
     }
 
     @Autowired
-    @Qualifier("timer")
+    @Qualifier(AppConfig.TIMER_BEAN)
     private Timer timer;
 
     public Timer getTimer() {

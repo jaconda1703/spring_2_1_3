@@ -10,7 +10,10 @@ import org.springframework.context.annotation.Configuration;
 @ComponentScan(basePackages = "app")
 public class AppConfig {
 
-    @Bean(name = "dog")
+    public static final String DOG_BEAN = "dog";
+    public static final String TIMER_BEAN = "timer";
+
+    @Bean(name = DOG_BEAN)
     public Dog getSay() {
         Dog dog = new Dog();
         return dog;
